@@ -1,0 +1,6 @@
+config/config.php
+database/*.sqlite
+.DS_Store
+.idea/
+.vscode/
+*.log
